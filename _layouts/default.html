@@ -12,7 +12,9 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="nav-wrap page-width">
-      <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.data.profile.name | escape }} — About">{{ site.data.profile.first_name | escape }}<span>.</span></a>
+      <a class="brand" href="{{ '/' | relative_url }}">
+  {{ site.data.profile.name | escape }}
+</a>
       <nav aria-label="Main navigation" class="site-nav">
         <a href="{{ '/' | relative_url }}"{% if page.title == 'About' %} aria-current="page"{% endif %}>About</a>
         <a href="{{ '/experience.html' | relative_url }}"{% if page.title == 'Experience' %} aria-current="page"{% endif %}>Experience</a>
