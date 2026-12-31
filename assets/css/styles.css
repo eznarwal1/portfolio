@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
 :root {
   --paper: #f7f7f3;
   --surface: #ffffff;
@@ -190,3 +191,14 @@ h1, h2, h3, p { margin-top: 0; }
 .hero-description > :last-child, .page-lead > :last-child { margin-bottom: 0; }
 .project-image { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 7px; margin-bottom: 18px; background: #eef2ed; }
 .project-card .text-link { margin: 0 0 14px; }
+body {
+    font-family: 'Manrope', sans-serif;
+}
+
+.hero {
+    padding-bottom: 24px;
+}
+
+.hero + .section {
+    padding-top: 24px;
+}
