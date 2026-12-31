@@ -30,20 +30,15 @@
         <h2>{{ site.data.profile.contact_heading | escape }}</h2>
         <p>{{ site.data.profile.contact_text | escape }}</p>
       </div>
-      <div class="contact-buttons">
-        {% if site.data.profile.email and site.data.profile.email != '' %}
-        <a class="button button-contact" href="mailto:{{ site.data.profile.email | escape }}">Email <span aria-hidden="true">↗</span></a>
-        {% endif %}
-        {% if site.data.profile.linkedin and site.data.profile.linkedin != '' %}
-        <a class="button button-contact" href="{{ site.data.profile.linkedin | escape }}" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-        {% endif %}
-        {% if site.data.profile.github and site.data.profile.github != '' %}
-        <a class="button button-contact" href="{{ site.data.profile.github | escape }}" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-        {% endif %}
-        {% if site.data.profile.phone and site.data.profile.phone != '' %}
-        <a class="button button-contact" href="tel:{{ site.data.profile.phone | escape }}">Phone <span aria-hidden="true">↗</span></a>
-        {% endif %}
-      </div>
+     <div class="contact-buttons">
+  <span class="contact-text">{{ site.data.profile.email }}</span>
+  <span class="contact-text">{{ site.data.profile.phone }}</span>
+  <a class="button button-contact"
+     href="{{ site.data.profile.linkedin }}"
+     target="_blank" rel="noopener noreferrer">
+    LinkedIn
+  </a>
+</div>
       <div class="footer-bottom"><span>© <span class="current-year">{{ site.time | date: '%Y' }}</span> {{ site.data.profile.name | escape }}</span><a href="#main">Back to top ↑</a></div>
     </div>
   </footer>
