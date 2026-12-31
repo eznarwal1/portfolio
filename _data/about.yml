@@ -45,7 +45,7 @@ capabilities:
   - FDM
   - CNC routing
 - title: Hardware & system integration
-  description: Mechanical and electrical packaging, wiring, instrumentation, prototyping, and iterative troubleshooting of integrated systems.
+  description: Mechanical and electrical packaging, wiring, instrumentation, prototyping, integrated systems.
   tags:
   - DAQ
   - Python
