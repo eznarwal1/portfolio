@@ -24,12 +24,19 @@
   </header>
   <main id="main">{{ content }}</main>
   <footer class="site-footer">
-    <div class="page-width footer-inner">
-      <div>
-        <p class="eyebrow">Get in touch</p>
-        <h2>{{ site.data.profile.contact_heading | escape }}</h2>
-        <p>{{ site.data.profile.contact_text | escape }}</p>
-      </div>
+    <div>
+  <h2>Contact</h2>
+  <p>{{ site.data.profile.email }}</p>
+  <p>{{ site.data.profile.phone }}</p>
+</div>
+
+<div class="contact-buttons">
+  <a class="button button-contact"
+     href="{{ site.data.profile.linkedin }}"
+     target="_blank" rel="noopener noreferrer">
+    LinkedIn
+  </a>
+</div>
      <div class="contact-buttons">
   <span class="contact-text">{{ site.data.profile.email }}</span>
   <span class="contact-text">{{ site.data.profile.phone }}</span>
