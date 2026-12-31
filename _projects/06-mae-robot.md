@@ -1,6 +1,6 @@
 ---
 order: 6
-title: Mobile Robot Design Challenge
+title: MAE 003 Robot Project
 slug_id: mae-robot
 context: UCSD · MAE 003
 label: Robotics
