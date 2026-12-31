@@ -392,3 +392,12 @@ body {
         display: none;
     }
 }
+/* Grey secondary text on the Experience page */
+.experience-content .role {
+    color: var(--muted);
+}
+
+/* Orange current-position indicator */
+.small-label.current .status-dot {
+    background: #f28c28;
+}
