@@ -41,7 +41,7 @@ capabilities:
 - title: Manufacturing & fabrication
   description: CNC toolpath generation, 3D printing, laser cutting, sheet-metal fabrication, and hands-on mechanical assembly.
   tags:
-  - Inventor CAM
+  - CAM
   - FDM
   - CNC routing
 - title: Hardware & system integration
