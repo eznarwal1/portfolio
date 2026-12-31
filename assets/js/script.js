@@ -36,3 +36,26 @@ if (filterBar && filterButtons.length && projects.length) {
     }
   });
 }
+const themeToggle = document.getElementById("theme-toggle");
+
+function setTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+
+    if (themeToggle) {
+        themeToggle.setAttribute(
+            "aria-pressed",
+            String(theme === "dark")
+        );
+    }
+
+    localStorage.setItem("portfolio-theme", theme);
+}
+
+setTheme(localStorage.getItem("portfolio-theme") || "light");
+
+if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+        const current = document.documentElement.dataset.theme;
+        setTheme(current === "dark" ? "light" : "dark");
+    });
+}
