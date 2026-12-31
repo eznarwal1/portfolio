@@ -19,6 +19,14 @@
         <a href="{{ '/' | relative_url }}"{% if page.title == 'About' %} aria-current="page"{% endif %}>About</a>
         <a href="{{ '/experience.html' | relative_url }}"{% if page.title == 'Experience' %} aria-current="page"{% endif %}>Experience</a>
         <a href="{{ '/projects.html' | relative_url }}"{% if page.title == 'Projects' %} aria-current="page"{% endif %}>Projects</a>
+        <button class="theme-toggle" id="theme-toggle"
+        type="button" aria-label="Toggle dark mode"
+        aria-pressed="false">
+  <span class="theme-track">
+    <span class="theme-thumb"></span>
+  </span>
+  <span class="theme-label">Dark mode</span>
+</button>
       </nav>
     </div>
   </header>
@@ -30,7 +38,6 @@
       <p>{{ site.data.profile.email | escape }}</p>
       <p>{{ site.data.profile.phone | escape }}</p>
     </div>
-
     <div class="contact-buttons">
       <a class="button button-contact"
          href="{{ site.data.profile.linkedin }}"
