@@ -3,7 +3,7 @@ layout: projects
 title: Projects
 heading: Selected engineering work
 permalink: /projects.html
-description: Selected mechanical, electromechanical, robotics, and software projects by Athen Chong.
+description: Selected mechanical, electromechanical, robotics, and software projects
 ---
 
-A collection of mechanical, electromechanical, and software projects, focusing on my contributions, design decisions, and results.
+A collection of mechanical, electromechanical, and software projects
