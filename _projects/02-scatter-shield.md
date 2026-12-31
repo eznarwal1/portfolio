@@ -11,7 +11,6 @@ featured: false
 summary: Custom sheet-metal shielding designed around a tightly packaged vehicle powertrain.
 tags:
 - CAD
-- 5052 aluminum
 - Laser cutting
 - Sheet-metal bending
 ---
