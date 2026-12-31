@@ -23,13 +23,6 @@ layout: default
     {% endfor %}
   </aside>
 </section>
-<section class="results-band" aria-label="Selected accomplishments">
-  <div class="page-width results-grid">
-    {% for item in about.results %}
-    <div class="result"><strong>{{ item.value | escape }}</strong><span>{{ item.label | escape }}</span></div>
-    {% endfor %}
-  </div>
-</section>
 <section class="section page-width">
   <div class="section-heading"><p class="eyebrow">What I do</p><h2>From concept to working hardware.</h2></div>
   <div class="capability-grid">
