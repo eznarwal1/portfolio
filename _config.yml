@@ -7,6 +7,8 @@ collections:
   experience:
     output: false
   projects:
-    output: false
+      projects:
+    output: true
+    permalink: /projects/:name/
 exclude:
   - README.md
