@@ -12,3 +12,9 @@ collections:
     permalink: /projects/:name/
 exclude:
   - README.md
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
