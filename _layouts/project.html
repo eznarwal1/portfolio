@@ -1,0 +1,60 @@
+---
+layout: default
+---
+
+<article class="page-width project-detail">
+
+  <a class="text-link" href="{{ '/projects.html' | relative_url }}">
+    ← All projects
+  </a>
+
+  <p class="project-context">{{ page.context | escape }}</p>
+
+  <h1>{{ page.title | escape }}</h1>
+
+  <p class="project-detail-summary">
+    {{ page.summary | escape }}
+  </p>
+
+  {% if page.image and page.image != '' %}
+    <img class="project-detail-image"
+         src="{{ page.image | relative_url }}"
+         alt="{{ page.image_alt | default: page.title | escape }}">
+  {% endif %}
+
+  {% if page.metrics.size > 0 %}
+    <div class="project-metrics">
+      {% for metric in page.metrics %}
+        <div>
+          <strong>{{ metric.value | escape }}</strong>
+          <span>{{ metric.label | escape }}</span>
+        </div>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  <div class="project-detail-body">
+    {{ content }}
+  </div>
+
+  {% if page.gallery %}
+    <div class="project-gallery">
+      {% for image in page.gallery %}
+        <figure>
+          <img src="{{ image.src | relative_url }}"
+               alt="{{ image.alt | escape }}">
+          {% if image.caption %}
+            <figcaption>{{ image.caption | escape }}</figcaption>
+          {% endif %}
+        </figure>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  <div class="tags">
+    {% for tag in page.tags %}
+      <span>{{ tag | escape }}</span>
+    {% endfor %}
+  </div>
+
+</article>
