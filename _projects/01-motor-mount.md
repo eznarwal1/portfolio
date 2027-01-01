@@ -27,9 +27,13 @@ gallery:
   - src: /images/IMG_5304.jpeg
     alt: Final Motor Mount
     caption: The Final version of the motor mount, the material is set to 7075 aluminum. I have a 2.2 FoS on this version after 3 versions
-image: /images/motor-mount/image15.jpeg
+  - src: /images/image2.png
+    alt: Initial Motor Mount FEA
+    caption: The V1 motor mount FEA showing a min FoS of 1.2
+  - src: /images/image6.png
+    alt: V2 Motor Mount
+    caption: Motor mount V2 with adjusted geometry to compensate for the torque load from the motor. The FoS on this has also increased greatly from the original 1.2 to 2.2
+image: /images/image15.png
 ---
-
-### My contribution
 
 Calculated applied loads from motor torque and secondary forces, set up SolidWorks finite element analysis, and independently iterated the component geometry to improve structural performance.
