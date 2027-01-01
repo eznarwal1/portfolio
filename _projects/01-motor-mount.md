@@ -19,6 +19,7 @@ metrics:
   label: Minimum factor of safety
 - value: −36%
   label: Weight
+layout: project
 ---
 
 ### My contribution
