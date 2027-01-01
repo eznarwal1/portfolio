@@ -9,6 +9,8 @@ categories:
 - mechanical
 - robotics
 featured: false
+image: /images/Arm + EE AS.png
+image_alt: Arm CAD
 summary: A robot scoring mechanism combining a parametric arm assembly with a compact coaxial-differential wrist.
 tags:
 - Onshape
@@ -18,6 +20,7 @@ tags:
 metrics:
 - value: −70%
   label: CNC manufacturing lead time
+  
 ---
 
 ### My contribution
