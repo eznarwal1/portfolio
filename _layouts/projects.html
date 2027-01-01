@@ -23,7 +23,11 @@ layout: default
       {% if item.image and item.image != '' %}
       <img class="project-image" src="{{ item.image | relative_url }}" alt="{{ item.image_alt | default: item.title | escape }}" loading="lazy" decoding="async">
       {% endif %}
-      <h2>{{ item.title | escape }}</h2>
+      <h2>
+  <a class="project-card-link" href="{{ item.url | relative_url }}">
+    {{ item.title | escape }}
+  </a>
+</h2>
       <p class="project-summary">{{ item.summary | escape }}</p>
       {% if item.metrics and item.metrics.size > 0 %}
       <div class="project-metrics{% if item.metrics.size == 1 %} single{% endif %}">
