@@ -20,7 +20,7 @@ gallery:
   - src: /images/image (2).png
     alt: Scatter shield V1
     caption: This was the first version of the scatter shield, heavily inspired by the previous years'. I made this one assuming that the aluminum would be thin enough to bend. While the metal could bend, it would be difficult to install and remove for maintenance.
-  - src: /images/motor mount drawing.png
+  - src: /images/Motor mount drawing.png
     alt: motor mount manufacturing drawing
     caption: Manufacturing drawing made for the scatter shield; mostly for documentation and practice with drawings as I manufactured the shield myself
   - src: /images/IMG_5772.jpg
