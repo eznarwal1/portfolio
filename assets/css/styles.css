@@ -971,3 +971,67 @@ button:focus-visible {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+/* Project image carousel */
+
+.project-carousel {
+  margin: 28px 0;
+}
+
+.carousel-slide {
+  margin: 0;
+}
+
+.carousel-slide[hidden] {
+  display: none;
+}
+
+.carousel-slide img {
+  display: block;
+  width: 100%;
+  height: clamp(240px, 55vw, 540px);
+  object-fit: contain;
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+
+.carousel-slide figcaption {
+  margin-top: 12px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.carousel-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.carousel-controls[hidden] {
+  display: none;
+}
+
+.carousel-controls button {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--button-radius);
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.carousel-controls button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.carousel-counter {
+  color: var(--muted);
+  font-size: 14px;
+  min-width: 50px;
+  text-align: center;
+}
