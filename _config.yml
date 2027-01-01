@@ -2,19 +2,22 @@ title: Athen Chong
 description: Mechanical engineering portfolio
 url: "https://eznarwal1.github.io"
 baseurl: "/portfolio"
+
 markdown: kramdown
+
 collections:
   experience:
     output: false
   projects:
-      projects:
     output: true
-    permalink: /projects/:name/
-exclude:
-  - README.md
+    permalink: "/projects/:name/"
+
 defaults:
   - scope:
       path: ""
       type: projects
     values:
       layout: project
+
+exclude:
+  - README.md
