@@ -425,3 +425,96 @@ body {
 .project-grid {
     align-items: start;
 }
+/* Clickable project cards */
+.project-card {
+    position: relative;
+}
+
+.project-card-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.project-card:hover {
+    border-color: var(--highlight);
+}
+
+.project-card .text-link {
+    position: relative;
+    z-index: 2;
+}
+
+/* Individual project pages */
+.project-detail {
+    padding-block: 48px 72px;
+}
+
+.project-detail .project-context {
+    margin-top: 28px;
+}
+
+.project-detail h1 {
+    font-size: clamp(32px, 5vw, 54px);
+    line-height: 1.15;
+    margin-bottom: 16px;
+}
+
+.project-detail-summary {
+    color: var(--muted);
+    font-size: 20px;
+    margin-bottom: 28px;
+}
+
+.project-detail-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    corner-shape: squircle;
+    margin-bottom: 28px;
+}
+
+.project-detail-body {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+.project-detail-body h2,
+.project-detail-body h3 {
+    color: var(--ink);
+}
+
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+    margin-block: 32px;
+}
+
+.project-gallery figure {
+    margin: 0;
+}
+
+.project-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    corner-shape: squircle;
+}
+
+.project-gallery figcaption {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+@media (max-width: 650px) {
+    .project-gallery {
+        grid-template-columns: 1fr;
+    }
+}
