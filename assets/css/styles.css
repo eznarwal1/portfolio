@@ -401,3 +401,17 @@ body {
 .small-label.current .status-dot {
     background: #f28c28;
 }
+/* Squircle cards */
+.capability,
+.project-card,
+.project-metrics,
+.project-image {
+    border-radius: 8px;
+    corner-shape: squircle;
+}
+
+/* Buttons */
+.button {
+    border-radius: 5px;
+    corner-shape: squircle;
+}
