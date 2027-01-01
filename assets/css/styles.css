@@ -609,9 +609,15 @@ button:focus-visible {
 }
 
 .project-grid {
-  display: block;
-  column-count: 2;
-  column-gap: var(--card-gap);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--card-gap);
+    align-items: start;
+}
+
+.project-grid.masonry-active {
+    grid-auto-rows: 1px;
+    row-gap: 0;
 }
 
 .project-card {
@@ -621,8 +627,6 @@ button:focus-visible {
   align-items: flex-start;
   width: 100%;
   min-width: 0;
-  break-inside: avoid;
-  margin-bottom: var(--card-gap);
   padding: 25px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -941,7 +945,9 @@ button:focus-visible {
   .projects-section { padding-block: 19px 49px; }
   .filter-bar { gap: 6px; }
   .filter-button { font-size: 12px; padding: 7px 11px; }
-  .project-grid { column-count: 1; }
+ .project-grid {
+    grid-template-columns: minmax(0, 1fr);
+}
 
   .footer-inner {
     grid-template-columns: 1fr;
