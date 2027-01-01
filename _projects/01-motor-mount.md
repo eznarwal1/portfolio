@@ -21,10 +21,10 @@ metrics:
   label: Weight
 layout: project
 gallery:
-  - src: /assets/images/IMG_5301.jpeg
+  - src: /images/IMG_5301.jpeg
     alt: Motor Mount V1
     caption: Initial Version of the motor mount, I wasn't sure what to start with soe I made something similar to the example that was provided with the CAD of the motor
-  - src: /assets/images/IMG_5304
+  - src: /images/IMG_5304
     alt: Final Motor Mount
     caption: The Final version of the motor mount, the material is set to 7075 aluminum. I have a 2.2 FoS on this version after 3 versions
 ---
