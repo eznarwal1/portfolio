@@ -406,7 +406,7 @@ body {
 .project-card,
 .project-metrics,
 .project-image {
-    border-radius: 8px;
+    border-radius: 4px;
     corner-shape: squircle;
 }
 
